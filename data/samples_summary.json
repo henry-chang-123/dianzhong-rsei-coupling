@@ -1,0 +1,58 @@
+{
+ "n_scenes": 119,
+ "n_candidates_per_class": 1200,
+ "window_m": "30x30",
+ "purity_rule": "WorldCover classes within the 30 m x 30 m window centred on the candidate are all the same",
+ "seed": 2020,
+ "per_class": {
+  "林地": {
+   "candidates": 1321,
+   "pure_30m": 926,
+   "pure_ratio": 0.701,
+   "kept": 400,
+   "train": 280,
+   "test": 120
+  },
+  "灌草地": {
+   "candidates": 1202,
+   "pure_30m": 571,
+   "pure_ratio": 0.475,
+   "kept": 400,
+   "train": 280,
+   "test": 120
+  },
+  "耕地": {
+   "candidates": 1319,
+   "pure_30m": 699,
+   "pure_ratio": 0.53,
+   "kept": 400,
+   "train": 280,
+   "test": 120
+  },
+  "水体": {
+   "candidates": 1103,
+   "pure_30m": 980,
+   "pure_ratio": 0.888,
+   "kept": 400,
+   "train": 280,
+   "test": 120
+  },
+  "建设用地": {
+   "candidates": 1015,
+   "pure_30m": 463,
+   "pure_ratio": 0.456,
+   "kept": 400,
+   "train": 280,
+   "test": 120
+  },
+  "裸地": {
+   "candidates": 1062,
+   "pure_30m": 263,
+   "pure_ratio": 0.248,
+   "kept": 263,
+   "train": 184,
+   "test": 79
+  }
+ },
+ "n_features": 13
+}
